@@ -42,7 +42,7 @@ export function Navbar() {
 
         <div className="hidden md:flex">
           <Button asChild size="lg" className="h-9 px-4">
-            <Link href="/signup">Get Started</Link>
+            <Link href="/signup">Topic Checkup</Link>
           </Button>
         </div>
 
@@ -74,7 +74,7 @@ export function Navbar() {
             ))}
             <Button asChild size="lg" className="mt-2 h-10 w-full">
               <Link href="/signup" onClick={() => setOpen(false)}>
-                Get Started
+                Topic Checkup
               </Link>
             </Button>
           </nav>

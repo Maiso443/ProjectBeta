@@ -106,7 +106,7 @@ export default function Home() {
             <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button asChild size="lg" className="h-11 w-full px-6 text-sm sm:w-auto">
                 <Link href="/signup">
-                  Get Started
+                  Topic Checkup
                   <ArrowRight className="ml-1 size-4" />
                 </Link>
               </Button>
@@ -240,7 +240,7 @@ export default function Home() {
               className="h-11 bg-primary px-6 text-sm text-primary-foreground hover:bg-primary/90"
             >
               <Link href="/signup">
-                Get Started
+                Topic Checkup
                 <ArrowRight className="ml-1 size-4" />
               </Link>
             </Button>
